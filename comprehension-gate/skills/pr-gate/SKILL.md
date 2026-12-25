@@ -1,6 +1,6 @@
 ---
 name: pr-gate
-description: "Use when the user says '/pr-gate', when the comprehension-gate hook has just blocked `gh pr create` on the current branch, or when the user asks for the comprehension gate / Socratic quiz before opening a PR. Runs a short one-question-at-a-time verification interview (adapted from a university course's "Senior Reviewer" script) about the branch's change, grades honestly, and on PASS marks the branch so the PR can be opened. The user can opt out at any time; a skip is recorded, never argued. Always trigger on '/pr-gate'."
+description: "Use when the user says '/pr-gate', when the comprehension-gate hook has just blocked `gh pr create` on the current branch, or when the user asks for the comprehension gate / Socratic quiz before opening a PR. Runs a short one-question-at-a-time verification interview (adapted from Professor Sebnem Onsay's Senior Reviewer) about the branch's change, grades honestly, and on PASS marks the branch so the PR can be opened. The user can opt out at any time; a skip is recorded, never argued. Always trigger on '/pr-gate'."
 ---
 
 # /pr-gate — comprehension gate before a PR opens
@@ -10,8 +10,9 @@ description: "Use when the user says '/pr-gate', when the comprehension-gate hoo
 The rule: no PR opens until its author can explain what the change does,
 how it was verified, what the verification does not cover, why it is the
 right change, and what it costs or risks in the target environment. The
-format is adapted from a "Senior Reviewer" script used in a university
-data structures course. It matters most when the work is new to the user
+format is adapted from the Senior Reviewer, a tool by Professor Sebnem
+Onsay (Michigan State University, CSE 331):
+<https://www.aifirstengineering.org/learn/ai-first-engineering-tools/senior-reviewer>. It matters most when the work is new to the user
 (first Terraform imports, first hooks, a service they have not touched).
 The gate is a mechanism, not a ritual: it must be cheap to skip when the
 user says the change does not warrant it.

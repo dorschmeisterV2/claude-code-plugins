@@ -1,6 +1,6 @@
 {
   "name": "comprehension-gate",
-  "description": "Socratic comprehension gate before a PR opens: /pr-gate runs a short one-question-at-a-time verification interview about the branch (adapted from a university course's "Senior Reviewer" script); a PreToolUse hook blocks `gh pr create` until the branch is marked passed or explicitly skipped.",
+  "description": "Socratic comprehension gate before a PR opens: /pr-gate runs a short one-question-at-a-time verification interview about the branch (adapted from Professor Sebnem Onsay's Senior Reviewer); a PreToolUse hook blocks `gh pr create` until the branch is marked passed or explicitly skipped.",
   "version": "1.0.0",
   "author": {
     "name": "Noah Dorsch"

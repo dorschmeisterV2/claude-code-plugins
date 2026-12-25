@@ -66,3 +66,9 @@ disable the hook for a session.
   look only at the diff since it.
 - An opt-out that is cheap and recorded gets used honestly; a gate that cannot
   be skipped gets worked around.
+
+## Credit
+
+`comprehension-gate` adapts, with permission, the
+[Senior Reviewer](https://www.aifirstengineering.org/learn/ai-first-engineering-tools/senior-reviewer)
+by Professor Sebnem Onsay.

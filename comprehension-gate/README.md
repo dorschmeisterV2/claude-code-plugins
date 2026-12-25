@@ -3,8 +3,8 @@
 A gate between "the branch is ready" and "the PR is open". Before Claude runs
 `gh pr create`, the user has to have either passed a short Socratic interview
 about the change (`/pr-gate`) or explicitly skipped it. The interview format
-is adapted from a "Senior Reviewer" script used in a university data
-structures course: one question at a time, no answers revealed before an
+is adapted from the [Senior Reviewer](https://www.aifirstengineering.org/learn/ai-first-engineering-tools/senior-reviewer)
+by Professor Sebnem Onsay, which I first used in CSE 331 at Michigan State: one question at a time, no answers revealed before an
 attempt, honest partial grading, and a ladder of smaller questions when the
 user is stuck.
 
@@ -44,3 +44,11 @@ The hook needs `jq` and `git` on the PATH. Installs are recorded per Claude
 config directory, so with several devcontainers set `CLAUDE_CONFIG_DIR` (or
 run the commands inside each container). After editing the plugin,
 `claude plugin update comprehension-gate` refreshes the installed copy.
+
+## Credit
+
+The interview format is adapted, with permission, from the
+[Senior Reviewer](https://www.aifirstengineering.org/learn/ai-first-engineering-tools/senior-reviewer)
+by Professor Sebnem Onsay (AI First Engineering). The original is a course
+tool; this plugin reworks its rules for reviewing real code changes before a
+pull request.
